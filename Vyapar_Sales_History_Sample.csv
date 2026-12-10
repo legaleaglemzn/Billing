@@ -1,0 +1,5 @@
+Date,Invoice No.,Party Name,Transaction Type,Total Amount,Received,Balance Due,Payment Type,Notes
+2026-12-01,INV-2026-001,Shree Balaji Kirana Store,Sale,12450,8000,4450,UPI,Route Jansath Delivery
+2026-12-03,INV-2026-002,Gupta Provision & General,Sale,8600,8600,0,Cash,Full Cash Settled
+2026-12-05,INV-2026-003,Rastogi Traders,Sale,24800,10000,14800,Bank,10+1 Scheme Applied
+2026-12-07,INV-2026-004,Chaudhary Super Mart,Sale,6200,3200,3000,Cash,Balance Next Beat

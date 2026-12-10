@@ -1,0 +1,6 @@
+Item Name,Item Code,HSN,Category,Base Unit,Secondary Unit,Conversion Rate,MRP,Sale Price,Wholesale Price,Purchase Price,Tax Rate,Opening Stock Qty,Min Stock,Batch No,Expiry Date,Godown
+Dawat Bathing Soap 100g (Box 24),DWT100,3401,Bathing Soap,Box,Pcs,24,720,560,520,440,18,85,15,B2609,2027-09-30,Main Godown
+Njeo Lime Fresh Soap 125g (Box 24),NJO125,3401,Bathing Soap,Box,Pcs,24,840,640,595,500,18,62,12,N2610,2027-10-31,Main Godown
+PowerWash Dishwash Tub 500g,PWD500,3402,Dishwash,Pcs,Pcs,1,115,92,85,68,18,140,25,PW112,2027-06-30,Main Godown
+Sparkle Detergent Powder 1Kg,SPK1KG,3402,Detergent,Bag,Pcs,10,950,780,740,620,18,45,10,SP884,2027-12-31,Shop Counter
+CleanMax Floor Cleaner 1L,CLM1L,3402,Household Cleaner,Case,Bottle,12,1320,1040,980,810,18,30,8,CM401,2027-08-31,Main Godown

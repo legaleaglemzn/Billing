@@ -1,0 +1,29 @@
+{
+  "name": "VyaparX Ultra ERP — Complete Indian Billing, Khata, Marg & Staff Suite",
+  "short_name": "VyaparX Ultra",
+  "description": "100% Offline, Ultra-Fast GST/Non-GST Billing, Khata, Inventory, Batch/Expiry, Staff Attendance, Payroll & 40+ Reports ERP.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
